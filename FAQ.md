@@ -1,7 +1,5 @@
-<div style="text-align: center;">
 yet-another-anime-game-launcher FAQ
-===================================
-</div>
+---
 
 ### 1. The game is downloading so many zip pieces, how many does it need to download?
 ### 2. How much space do I need?
