@@ -5,7 +5,7 @@ yet-another-anime-game-launcher FAQ
 ### 2. How much space do I need?
 ### 3. Why don't I have enough space?
 
-As the version 4.2, the game itself is close to 90G, it comes with several 10G zip pieces. Said that, you need twice the space to install: It will download the game, unzip, and then delete the zips, so you'll have half of the space back.
+As the version 4.5, the game itself is close to 90G, it comes with several 10G zip pieces. Said that, you need twice the space to install: It will download the game, unzip, and then delete the zips, so you'll have half of the space back.
 
 ---
 
