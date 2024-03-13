@@ -1,6 +1,7 @@
 ### <div style="text-align: center;"> yet-another-anime-game-launcher FAQ 常见问题解答
 
-注：以下诸多内容均以国际服版本作为测试。国服请到QQ群咨询。
+
+###### 注：以下诸多内容均以国际服版本作为测试。国服可能略有不同，详细内容请到QQ群咨询。
 
 </div>
 
