@@ -1,5 +1,7 @@
 ### <div style="text-align: center;"> yet-another-anime-game-launcher FAQ 常见问题解答
 
+注：以下诸多内容均以国际服版本作为测试。国服请到QQ群咨询。
+
 </div>
 
 ---
@@ -121,7 +123,7 @@ Mods需要在相同的genshin wineprefix中运行,这是yaagl不支持的。
 
 ### 17.	下载不同配音时游戏闪退
 
-解决方案因人而异，但大部分时间尝试不同的wine版本就能解决问题。如果还是不能解决，请到[discord support channel](https://discord.com/channels/1085010808678912090/1091003550181621762) 问一问吧。
+解决方案因人而异，但大部分时间尝试不同的wine版本就能解决问题。如果还是不能解决，请到[discord support channel](https://discord.com/channels/1085010808678912090/1091003550181621762) 或QQ群问一问吧。
 
 ---
 
