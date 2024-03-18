@@ -15,13 +15,13 @@ As the version 4.5, the game itself is close to 90G, it comes with several 10G z
 
 ---
 
-### 5. Isn't a virtual machine?
+### 5. Is wine a virtual machine?
 Sort of. A virtual machine such as [Parallels](https://www.parallels.com) virtualize an entire operating system, so you'll need a portion of your hardware to run this operating system. While [wine](https://www.winehq.org/) will reuse your actual operating system assets since you're only translating the instructions needed.<br>
 Worth noting some games are known to run quite well under Parallels if you own a machine with enough RAM.
 
 ---
 
-### 6. Isn't emulation?
+### 6. Is wine emulation?
 No. Emulation means you have to recreate an entire machine inside another. You have to make your software thinks it's another machine. For example, a Super Nintendo have a total different hardware of your actual machine, so you need an entire software "enclosure" to make your ROM actually thinks you have a real machine. A virtualization will only translate the necessary instructions to run what you need.<br>
 Let's use a better example, do you know Windows can't run 32bit applications? That's right, it doesn't, it needs a compatibility layer called **Windows on Windows64** which is a bunch of 32bit dlls to make this happens (if you have a windows install, there's a folder called SYSWOW64 inside your windows folder), wine does exact the same thing but for windows applications being able to run in other OS.
 
@@ -59,6 +59,7 @@ Try this:
 
 - Disable volumetric fog (it can introduces more lags than benefits)
 - Disable or set to a minimum possible shadow quality
+- Disable Dynamic Character Resolution
 
 If still slow, those will degrade the graphics but it will give you more performance:
 
@@ -89,7 +90,7 @@ Open the settings in the launcher and make sure all HUD options are disabled.
 
 ### 13.	Does YAAGL work on MacOS Sonoma?
 
-Yes.
+Yes. But for ARM(M1, M2, M3 etc.) Macs, you will need Sonoma 14.4 or later.
 
 ---
 
@@ -107,7 +108,7 @@ There's no observed bans specifically for running GI on Mac thought.
 
 ---
 
-### 16.	GI doesn’t play on my headphones
+### 16.	GI doesn’t play sound on my headphones
 
 You should plug in your headphones before you start the game.
 
@@ -121,7 +122,7 @@ The solution may vary from person to person, but most of the time trying on a di
 
 ### 18.	Crossover does not show on YAAGL settings
 
-Make sure you have installed crossover properly and have opened at least one time.<br>
+You need 16GB or more RAM. Make sure you have installed crossover properly and have opened at least one time.<br>
 Close the launcher, reopen, and check if the crossover option is there.
 
 ---
@@ -203,8 +204,8 @@ Make sure you're using the correct version of YAAGL. YAAGL OS is for oversea pla
 
 ---
 
-### 32. Does YAAGL works with older MacOS version?
-In theory it should. Try it and tell us.
+### 32. Does YAAGL work with older MacOS version?
+In theory it should for Intel Macs. Try it and tell us.
 
 ---
 
