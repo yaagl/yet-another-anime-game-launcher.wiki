@@ -5,7 +5,7 @@ yet-another-anime-game-launcher FAQ
 ### 2. How much space do I need?
 ### 3. Why don't I have enough space?
 
-As the version 4.5, the game itself is close to 90G, it comes with several 10G zip pieces. Said that, you need twice the space to install: It will download the game, unzip, and then delete the zips, so you'll have half of the space back.
+As the version 4.5, the game itself is close to 100G, it comes with several 10G zip pieces. Said that, you need twice the space to install: It will download the game, unzip, and then delete the zips, so you'll have half of the space back.
 
 ---
 
@@ -74,11 +74,12 @@ Yes. Make sure the drive is formatted as APFS.
 
 ---
 
-### 11. Can I run mods?
+### 11. Can I run mods? (Custom skins, fps unlock etc.,)
 
 Maybe. The question is, should you?
-Mods needs to be run inside the same wineprefix of genshin, which yaagl doesn't support.
+Mods need to be run inside the same wineprefix of genshin, which yaagl doesn't support.
 Also, worth noting since you're changing a game behavior and an internal structure of the game, it can be considered an "abnormal behavior" by the server anti-cheat and you don't want that.
+Please do not ask us for help on this subject.
 
 ---
 
@@ -161,7 +162,7 @@ Ex.: Playcover or on an officially supported platform.
 
 ---
 
-### 24.	Do I have to hide my UUID?
+### 24.	Do I have to hide my UID?
 
 Yes. We love to see screenshots, even more if you manage to provide one for a bug report or support, but make sure your UUID isn't there, you may eventually increase your chances of being identified as someone playing on an unsupported platform.
 
