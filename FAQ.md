@@ -205,25 +205,29 @@ Make sure you're using the correct version of YAAGL. YAAGL OS is for oversea pla
 
 ---
 
-### 32. Does YAAGL work with older MacOS version?
-In theory it should for Intel Macs. Try it and tell us.
+### 32. Does YAAGL works with older MacOS version?
+In theory it should. Try it and tell us.
 
 ---
 
-### 33. How do I uninstall?
+### 33. Honkai Impact 3rd launched for MacOS, what this means to yaagl?
+Short answer: Nothing. 
+Long answer: The Official Honkai Impact 3rd app is an ipad app using catalyst. Which is fine, but keep in mind that isn't a native macOS nor have any optimizations for macOS. It just happens to work on macOS because catalyst provides the API for this to happens (just like playcover). With all said, doesn't mean that a native macOS is coming or not, only Hoyo can answer that.
+
+---
+
+### 34. How do I uninstall?
 Drag yaagl from Application folder to the bin, then delete folder `~/Library/Application Support/Yaagl` or `~/Library/Application Support/Yaagl OS` if you are using oversea version.
 
 ---
 
-### 34.	I have an issue not listed here
+### 35.	I have an issue not listed here
 
 If you have a visual error or something that is breaking for no reason, go to [discord and use the support channel](https://discord.com/channels/1085010808678912090/1091003550181621762). If you think it's a software issue and you're capable of debugging further, [use github issue tracker instead](https://github.com/3Shain/yet-another-anime-game-launcher/issues).<br>
 Also, make sure you're clear, explain with details, give detailed information of the model of your mac, we can't read your mind and guess your problem. Don't create issues with "Help me" or "I have a problem" with the subject, try to use a subjective text about your problem, help us help you.
 
 ---
 
-### 35. I don't understand this FAQ, I just want to play the game.
+### 36. I don't understand this FAQ, I just want to play the game.
 
 Note this is a hack, developed by 3Shain using his free time, to make people who runs macOS, which is an unsupported platform, being able to run the game. If you're incapable of making a little effort to understand what is written here or to report a problem with enough information of your error, we suggest you to stick to a supported platform such as Windows or a mobile one.
-
-
