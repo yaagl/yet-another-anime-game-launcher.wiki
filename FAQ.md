@@ -212,7 +212,7 @@ In theory it should. Try it and tell us.
 
 ### 33. HI3 launched for MacOS, what this means to yaagl?
 Short answer: Nothing. 
-Long answer: The Official Hi3 app is an ipad app using catalyst. Which is fine, but keep in mind that isn't a native macOS nor have any optimizations for macOS. It just happens to work on macOS because catalyst provides the API for this to happens (just like playcover). With all said, doesn't mean that a native macOS is coming or not, only anime company can answer that.
+Long answer: The Official HI3 app is an ipad app using catalyst. Which is fine, but keep in mind that isn't a native macOS nor have any optimizations for macOS on arm. It just happens to work on macOS on arm because catalyst provides the API for this to happens (just like playcover). With all said, doesn't mean that a native macOS is coming or not, only "the anime company" can answer that.
 
 ---
 
