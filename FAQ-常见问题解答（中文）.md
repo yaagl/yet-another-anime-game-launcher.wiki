@@ -229,7 +229,7 @@ Intel Mac 的话理论上应该如此。可以试试看，然后告诉我们。M
 
 ### 33.	隔壁 hi3 出了 Mac 版本，这对 yaagl 意味着什么？
 
-这不意味什么。现在出的正式的 Mac 版 hi3 只不过是 iPad 版通过 catalyst 在 Mac 上运行。虽然这并非是什么坏事，但需要注意这不是原生的 Mac OS 程序也不具备任何对于在 Mac OS 环境中运行的优化。该程序之所以能在 Mac 上运行是依靠 catalyst 提供的 API （和 Playcover 一样）。因此，这不能说明一个 Mac OS 原生的版本是否会被推出，只有_米_知道。
+这不意味什么。现在出的正式的 Mac 版 hi3 只不过是 iPad 版通过 catalyst 在 Mac 上运行。虽然这并非是什么坏事，但需要注意这不是原生的 Mac OS 程序也不具备任何对于在 Mac OS 环境中运行的优化。该程序之所以能在 Mac 上运行是依靠 catalyst 提供的 API （和 Playcover 一样）。因此，这不能说明一个 Mac OS 原生的版本是否会被推出。
 
 ### 34. 如何卸载?
 
