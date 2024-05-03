@@ -227,19 +227,23 @@ Intel Mac 的话理论上应该如此。可以试试看，然后告诉我们。M
 
 ---
 
-### 33. 如何卸载?
+### 33.	隔壁 hi3 出了 Mac 版本，这对 yaagl 意味着什么？
+
+这不意味什么。现在出的正式的 Mac 版 hi3 只不过是 iPad 版通过 catalyst 在 Mac 上运行。虽然这并非是什么坏事，但需要注意这不是原生的 Mac OS 程序也不具备任何对于在 Mac OS 环境中运行的优化。该程序之所以能在 Mac 上运行是依靠 catalyst 提供的 API （和 Playcover 一样）。因此，这不能说明一个 Mac OS 原生的版本是否会被推出，只有_米_知道。
+
+### 34. 如何卸载?
 
 将yaagl从Application文件夹拖到废纸篓中，然后删除文件夹 `~/Library/Application Support/Yaagl` 或 `~/Library/Application Support/Yaagl OS` （如果您使用的是国际服版本的话）。
 
 ---
 
-### 34.	此处未列出的问题
+### 35.	此处未列出的问题
 
 请转到 [discord 并使用 support channel](https://discord.com/channels/1085010808678912090/1091003550181621762). 如果您认为这是软件问题，并且能够进一步调试， [使用 github issue tracker ](https://github.com/3Shain/yet-another-anime-game-launcher/issues).<br>
 
 ---
 
-### 35. 我看不懂这个FAQ，我只是想玩游戏
+### 36. 我看不懂这个FAQ，我只是想玩游戏
 
 这是一个非正式平台，由3Shain利用他的空闲时间开发，为了让使运行macOS的人，能够运行游戏。如果您不能努力了解此处写的内容，建议你使用支持的平台（如Windows或移动平台）。
 
