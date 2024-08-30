@@ -1,3 +1,6 @@
+### 警告：您不再需要這麼做了。由於 Crossover 所提供的 MoltenVK 已經是最新版本，因此此步驟已經過時。
+### Warning: you do not need to do this anymore. This step is deprecated, as the MoltenVK shipped by Crossover are up to date.
+
 简体中文：
 1. 从[此处](https://github.com/3Shain/winecx/releases/download/gi-wine-1.0/libMoltenVK.dylib)下载最新版MoltenVK
 2. 用Finder打开 `/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib64`, 将上面的文件替换本文件夹的同名文件(建议重命名旧文件作为备份)
