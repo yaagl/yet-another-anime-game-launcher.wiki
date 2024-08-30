@@ -5,7 +5,11 @@ yet-another-anime-game-launcher FAQ
 ### 2. How much space do I need?
 ### 3. Why don't I have enough space?
 
-As the version 4.5, the game itself is close to 100G, it comes with several 10G zip pieces. Said that, you need twice the space to install: It will download the game, unzip, and then delete the zips, so you'll have half of the space back.
+- 100G total
+- split into several 10G .zip files
+- 200G free space for initial install
+
+As the version 5.0, the game itself is around 100Gb to 120Gb depending on how many language packs are installed. It comes with several 10G zip pieces. Said that, you need twice the space to install: It will download the game, unzip, and then delete the zips, so you'll have half of the space back.
 
 ---
 
@@ -70,7 +74,8 @@ If still slow, those will degrade the graphics but it will give you more perform
 
 ### 10. Can I download YAAGL on an external storage?
 
-Yes. Make sure the drive is formatted as APFS. 
+Yes. Make sure the drive is formatted as APFS.
+Also, make sure you have at least 100G free space internally for the unzip to work. Otherwise you'll stuck at decompressing files.
 
 ---
 
@@ -192,6 +197,15 @@ Join the [official PlayCover Discord](https://discord.gg/RNCHsQHr3S) if you need
 
 ### 29. Commands return non-zero code?
 Like all the unresolved errors, we still haven't figure out what causing this but fresh install of MacOS seems to be fine.
+
+However, if you get the below or anything about /etc/hosts permission, please avoid using CleanMyMac or poor/sus antivirus. 
+```sh
+StdErr:
+0:3007: execution error: /bin/sh: /etc/hosts:
+Operation not permitted (1)
+```
+
+If you have to use a cleaner, [Pearcleaner](https://github.com/alienator88/Pearcleaner) and the timeless classics [Onyx](https://www.titanium-software.fr/en/onyx.html) exist. And they are free of cost.
 
 ---
 
