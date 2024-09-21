@@ -128,8 +128,8 @@ The solution may vary from person to person, but most of the time trying on a di
 
 ### 18.	Crossover does not show on YAAGL settings
 
-You need 16GB or more RAM. Make sure you have installed crossover properly and have opened at least one time.<br>
-Close the launcher, reopen, and check if the crossover option is there.
+Make sure you have installed crossover properly in /Applications and have opened at least one time.<br>
+Make sure the app is named exactly "CrossOver". Close the launcher, reopen, and check if the crossover option is there.
 
 ---
 
