@@ -132,7 +132,7 @@ Mods需要在相同的genshin wineprefix中运行,这是yaagl不支持的。
 
 确保已正确安装 crossover 至 /Applications，并且至少打开了一次。  
 
-确保 crossover 应用程序的名字是 ”CrossOver“。关闭应用程序，重新打开，然后检查是否存在crossover选项。
+确保 crossover 应用程序的名字是 ”CrossOver“。关闭应用程序，重新打开，然后检查是否存在crossover选项。另外最好在有 16 GB 物理内存的电脑上使用 crossover wine，否则运行质量可能达不到预期效果。
 
 ---
 
