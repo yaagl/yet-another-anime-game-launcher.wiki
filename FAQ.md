@@ -4,7 +4,7 @@ yet-another-anime-game-launcher FAQ
 ### 1. The game is downloading so many zip pieces, how many does it need to download?
 ### 2. How much space do I need?
 
-Same as the PC version, but double the space. (Examples below are Genshin Impact and the size could change anytime)
+Same as the PC version, but double the space for initial install. (Examples below are Genshin Impact and the size could change anytime)
 ### 3. Why don't I have enough space?
 
 - 100G total
