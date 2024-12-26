@@ -2,9 +2,13 @@ yet-another-anime-game-launcher FAQ
 ---
 
 ### 1. The game is downloading so many zip pieces, how many does it need to download?
+
+The game is not downloading over and over again. If you look carefully, you'll see it's written .zip001, then .zip002, then .zip003, etc. It can take up to 10 zip files to download a whole game. 
+
 ### 2. How much space do I need?
 
 Same as the PC version, but double the space for initial install. (Examples below are Genshin Impact and the size could change anytime)
+
 ### 3. Why don't I have enough space?
 
 - 100G total
