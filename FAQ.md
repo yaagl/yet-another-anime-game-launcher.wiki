@@ -3,7 +3,7 @@ yet-another-anime-game-launcher FAQ
 
 ### 1. The game is downloading so many zip pieces, how many does it need to download?
 
-The game is not downloading over and over again. If you look carefully, you'll see it's written .zip001, then .zip002, then .zip003, etc. It can take up to 10 zip files to download a whole game. 
+The game is not downloading over and over again. If you look carefully, you'll see it's written .zip001, then .zip002, then .zip003, etc. Depending on the game size, the amount of zip files you'll download will vary. It can take up to 10 zip files to download a whole game. 
 
 ### 2. How much space do I need?
 
