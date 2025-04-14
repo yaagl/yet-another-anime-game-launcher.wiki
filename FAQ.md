@@ -91,6 +91,7 @@ Maybe. The question is, should you?
 Mods need to be run inside the same wineprefix of genshin, which yaagl doesn't support.
 Also, worth noting since you're changing a game behavior and an internal structure of the game, it can be considered an "abnormal behavior" by the server anti-cheat and you don't want that.
 Please do not ask us for help on this subject.
+**We have no plans on implementing anything that goes further than running the original game and if some kind of external software does not work out of the box, please do not ask us for support for that matter.**
 
 ---
 
